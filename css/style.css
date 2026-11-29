@@ -266,7 +266,42 @@ th {
   }
 }
 @media (forced-colors: active) {
-  /* TODO */
+  body {
+    background: Canvas;
+    color: CanvasText;
+  }
+  header,
+  footer,
+  nav,
+  section,
+  article {
+    background: Canvas;
+    color: CanvasText;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+  nav a {
+    color: LinkText;
+  }
+  a {
+    color: LinkText;
+    text-decoration: underline;
+  }
+  th {
+    background: Canvas;
+    color: CanvasText;
+    border: 2px solid CanvasText;
+  }
+  section,
+  article {
+    border: 2px solid CanvasText;
+  }
+  a:focus-visible,
+  button:focus-visible,
+  .skip-link:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
 }
 @media (prefers-color-scheme: dark) and (prefers-contrast: more) {
   :root {
