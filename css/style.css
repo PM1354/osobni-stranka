@@ -253,9 +253,18 @@ th {
   }
 }
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root {
+    --card-bg: #ffffff;
+  }
+  section {
+    background-color: var(--card-bg);
+  }
 }
-
+@media (prefers-reduced-transparency: reduce)and (prefers-color-scheme: dark) {
+  :root {
+    --card-bg: #292929;
+  }
+}
 @media (forced-colors: active) {
   /* TODO */
 }
