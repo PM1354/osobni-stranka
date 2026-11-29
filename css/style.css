@@ -205,9 +205,37 @@ th {
   }
 }
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bd-bg: #ffffff;
+    --bd-txt: #000000;
+    --link: #000080;
+    --a-hover: #000000;
+    --nav-bg: #000000;
+    --nav-txt: #ffffff;
+    --border: #000000;
+    --card-bg: #ffffff;
+    --box-shadow: transparent;
+  }
+  header,
+  footer {
+    background: #000000;
+    color: #ffffff;
+  }
+  nav {
+    background: #000000;
+    border: 2px solid #000000;
+  }
+  section,
+  article {
+    border: 2px solid #000000;
+    background-image: none;
+    box-shadow: none;
+  }
+  th {
+    background-color: #000000;
+    color: #ffffff;
+  }
 }
-
 @media (prefers-reduced-motion: reduce) {
   /* TODO */
 }
@@ -218,4 +246,35 @@ th {
 
 @media (forced-colors: active) {
   /* TODO */
+}
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bd-bg: #000000;
+    --bd-txt: #ffffff;
+    --link: #ffff00;
+    --a-hover: #ffffff;
+    --nav-bg: #000000;
+    --nav-txt: #ffffff;
+    --border: #ffffff;
+    --card-bg: #000000;
+  }
+  header,
+  footer {
+    background: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+  }
+  section,
+  article {
+    background: #000000;
+    border: 2px solid #ffffff;
+  }
+  a {
+    color: #ffff00;
+    text-decoration: underline;
+  }
+  th {
+    background: #000000;
+    color: #ffffff;
+  }
 }
