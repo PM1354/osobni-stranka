@@ -190,10 +190,20 @@ th {
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --hdr-main: #111827;
+    --hdr-gradient: #34204f;
+    --white: #ffffff;
+    --bd-bg: #181818;
+    --bd-txt: #f1f1f1;
+    --nav-txt: #ffffff;
+    --nav-bg: #292929;
+    --link: #a8d1ff;
+    --a-hover: #ffffff;
+    --border: #777777;
+    --box-shadow: rgba(0, 0, 0, 0.5);
+    --card-bg: rgba(40, 40, 40, 0.85);
   }
 }
-
 @media (prefers-contrast: more) {
   /* TODO */
 }
