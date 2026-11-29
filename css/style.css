@@ -1,0 +1,92 @@
+*{
+  font-family: sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root{
+  --hdr-main: darkblue;
+  --hdr-gradient:purple;
+  --white: aliceblue;
+  --bd-bg:rgb(214, 214, 214);
+  --bd-txt: rgb(28, 28, 28);
+  --nav-txt:#e0a96d;
+  --nav-bg:#7c7c7c;
+  --a-hover:#fff;
+  --border:#fff;
+  --box-shadow:#000000;
+  
+}
+body{
+  font-family: sans-serif;
+  line-height: 1.6;
+  background-color: var(--bd-bg);
+  color: var(--bd-txt);
+}
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: grid;
+    gap: 20px;
+    grid-template-areas:
+        "header header header"
+        "nav nav nav"
+        "main main main"
+        "footer footer footer";
+    grid-template-columns: 1fr 3fr 1fr;
+}
+header{
+  grid-area: header;
+  background:linear-gradient(90,var(--hdr-main),var(--hdr-gradient));
+  color: var(--white);
+  text-align: center;
+}
+main{
+  grid-area: main;
+}
+nav ul{
+  grid-area: nav ;
+}
+nav li{
+
+}
+footer{
+  grid-area: footer;
+  background:linear-gradient(90,var(--hdr-main),var(--hdr-gradient));
+  color: var(--white);
+  text-align: center;
+}
+@media (min-width: 40em) {
+  /* TODO */
+}
+
+@media (min-width: 60em) {
+  /* TODO */
+}
+
+@media (min-width: 80em) {
+  /* TODO */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* TODO */
+  }
+}
+
+@media (prefers-contrast: more) {
+  /* TODO */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* TODO */
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  /* TODO */
+}
+
+@media (forced-colors: active) {
+  /* TODO */
+}
